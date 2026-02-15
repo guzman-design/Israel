@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amistad</title>
+</head>
+    
+<style>
+
+    body{
+        height: 100vh;
+        background-color: #a059d6 ;
+        margin: 0;
+    }
+
+.contenedor{
+    position: relative;
+    width: 390px;
+    height: 844px;
+    margin: 0 auto;
+    border-radius: 30px;
+
+
+    /* Fondo morado elegante */
+    background: radial-gradient(
+        circle at top center,
+        #c77dff 0%,
+        #7b2cbf 40%,
+        #3c096c 75%,
+        #461572 100%
+    );
+
+    /* Brillo exterior */
+    box-shadow: 
+        0 0 60px rgba(199, 125, 255, 0.5),
+        0 0 120px rgba(123, 44, 191, 0.4);
+}
+
+/* Reflejo suave tipo vidrio */
+.contenedor::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at 20% 30%, 
+        rgba(255,255,255,0.08), 
+        transparent 40%
+    );
+    pointer-events: none;
+}
+
+
+
+
+    .btn1 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+    }
+
+    @keyframes caer{
+        0%{
+            top: -90px
+        }
+
+        100%{
+            top: 20px;
+        }
+        
+    }
+
+    /* Animación */
+@keyframes caer {
+    0% { top: -100px; }
+    100% { top: var(--top-final)}; 
+}
+
+/* Aplicar animación a cada botón con retrasos */
+.btn1 { --top-final: 50px; left: 40px; animation: caer 1s ease 0s forwards; }
+.btn2 { --top-final: 50px; margin-left: 200px; animation: caer 1s ease 0.4s forwards; }
+.btn3 { --top-final: 220px; margin-left: 10px; animation: caer 1s ease 0.8s forwards; }
+.btn4 { --top-final: 220px; margin-left: 200px; animation: caer 1s ease 1.2s forwards; }
+.btn5 { --top-final: 410px; margin-left: 10px; animation: caer 1s ease 1.4s forwards; }
+.btn6 { --top-final: 410px; margin-left: 200px; animation: caer 1s ease 1.8s forwards; }
+.btn7 { --top-final: 550px; margin-left: 100px; animation: caer 1s ease 2.2s forwards; }
+
+.btn1:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(106, 92, 255, 0.3);
+}
+
+
+
+
+    .btn2 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+    }
+
+.btn2:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(106, 92, 255, 0.3);
+}
+
+
+
+
+    .btn3 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 253, 253);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+    }
+
+.btn3:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(106, 92, 255, 0.3);
+}
+
+
+
+
+    .btn5 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+        box-shadow: 0 0 15px rgba(106, 92, 255, 0.6);
+    }
+
+.btn5:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(106, 92, 255, 0.3);
+}
+
+
+
+
+    .btn4 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+    }
+
+.btn4:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(106, 92, 255, 0.3);
+}
+
+
+
+    .btn6 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 253, 253);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+    }
+
+.btn6:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(106, 92, 255, 0.3);
+}
+
+
+    .btn7 {
+        position: absolute;
+        width: 90px;                 /* tamaño circular */
+        height: 90px;
+        border-radius: 50%;
+        border: none;
+        background: linear-gradient(135deg, #6a5cff, #3e1d56);
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        font-size: 25px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        top: -80px;
+        left: 30px;
+    }
+
+.btn7:active {
+  transform: scale(0.9);       /* feedback al tocar */
+  box-shadow: 0 2px 6px rgba(125, 120, 183, 0.3);
+}
+ 
+
+
+.letra {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    color: #fff;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.btn input:checked + .letra {
+    opacity: 1;
+}
+
+    .letra h3{
+    font-size: 22px;           
+    font-weight: bold;
+    font-family: arial;
+    color: #ffffff;
+    white-space: nowrap;
+    display: flex;
+    justify-content: center;
+    
+    }
+
+
+
+    
+</style>
+
+<body>
+    <div class="contenedor">
+        <div class="btn1">2019</div>
+        <div class="btn2">2020</div>
+        <div class="btn3">2021</div>
+        <div class="btn4">2022</div>
+        <div class="btn5">2023</div>
+        <div class="btn6">2024</div>
+        <div class="btn7">2025</div> 
+
+          <div id="letra" ></div>
+
+          <label class="btn btn1">
+  2019
+  <input type="checkbox" hidden>
+  <span class="letra">Un dia te conoci</span>
+</label>
+
+<label class="btn btn2">
+  2020
+  <input type="checkbox" hidden>
+  <span class="letra">nos isimos amigos</span>
+</label>
+
+<label class="btn btn3">
+  2021
+  <input type="checkbox" hidden>
+  <span class="letra"> fui a tu casa sin saber que pasaria </span>
+</label>
+
+<label class="btn btn4">
+  2022
+  <input type="checkbox" hidden>
+  <span class="letra">pasamos tiempo juntos </span>
+</label>
+
+<label class="btn btn5">
+  2023
+  <input type="checkbox" hidden>
+  <span class="letra">convivimos y reimos</span>
+</label>
+
+<label class="btn btn6">
+  2024
+  <input type="checkbox" hidden>
+  <span class="letra">nunca pense que serias</span>
+</label>
+
+<label class="btn btn7">
+  2025
+  <input type="checkbox" hidden>
+  <span class="letra">MI MEJOR AMIGA <br><br>
+            <h3 >FELIZ DIA DE LA AMISTAD <br>
+            y vamos por el 2026 T.Q.M.💜</h3>
+</label>
+
+
+
+</body>
+</html>
